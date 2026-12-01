@@ -2,6 +2,13 @@ Hattori designs, builds and runs software products. One developer with a team of
 
 When we build a product, we write parts that we want to use again. We release them here as open source, MIT licensed. Most of them are libraries for Elixir and Phoenix.
 
+### We also run
+
+| | |
+|---|---|
+| [**Lotus**](https://github.com/elixir-lotus) | Business intelligence inside your Phoenix app: SQL editor, dashboards and charts. [lotusbi.com](https://lotusbi.com) |
+| [**ElixirEvents**](https://github.com/elixirevents/elixirevents) | The home for Elixir and BEAM events: conferences, meetups and talks. [elixirevents.org](https://elixirevents.org) |
+
 ### Interface for LiveView
 
 | | |
@@ -28,7 +35,6 @@ When we build a product, we write parts that we want to use again. We release th
 | [**Strongbox**](https://github.com/hattoriai/strongbox) | Encrypted Ecto fields, blind indexes and key rotation |
 | [**Sekisho**](https://github.com/hattoriai/sekisho) | Permissions: from a simple check to roles, sharing and inherited access |
 | [**Issho**](https://github.com/hattoriai/issho) | Collaboration: rooms, presence, documents, and AI agents beside people |
-| [**Lotus**](https://github.com/elixir-lotus/lotus) | Reports: queries and dashboards inside your app |
 
 ### Agents
 
